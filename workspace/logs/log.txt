@@ -1,0 +1,43 @@
+2026-04-05 23:13:52.136025 - Starting schema generation
+2026-04-05 23:13:52.137254 - ERROR: [Errno 2] No such file or directory: 'workspace/input/prompt.txt'
+2026-04-05 23:20:02.855036 - Starting schema generation
+2026-04-05 23:20:02.856359 - ERROR: read_prompt() missing 1 required positional argument: 'file_path'
+2026-04-05 23:22:36.147549 - Starting schema generation
+2026-04-05 23:22:36.150490 - System and user prompts loaded
+2026-04-05 23:22:36.151104 - ERROR: generate_schema() takes 0 positional arguments but 2 were given
+2026-04-05 23:25:39.212705 - Starting schema generation
+2026-04-05 23:25:39.216011 - System and user prompts loaded
+2026-04-05 23:25:40.092144 - ERROR: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-04-05 23:27:30.509213 - Starting schema generation
+2026-04-05 23:27:30.512146 - System and user prompts loaded
+2026-04-05 23:27:30.760406 - ERROR: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-04-05 23:29:39.468768 - Starting schema generation
+2026-04-05 23:29:39.472952 - System and user prompts loaded
+2026-04-05 23:29:41.447206 - Schema generated via Groq
+2026-04-05 23:29:41.452801 - Schema saved to file
+2026-04-05 23:29:42.031000 - ERROR: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '```sql
+CREATE TABLE users (
+  `id` INT AUTO_INCREMENT,
+  `email` VARCHAR(255) NO' at line 1
+2026-04-05 23:32:18.055745 - Starting schema generation
+2026-04-05 23:32:18.058598 - System and user prompts loaded
+2026-04-05 23:32:19.667859 - Schema generated via Groq
+2026-04-05 23:32:19.671863 - Schema saved to file
+2026-04-05 23:32:24.159440 - ERROR: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'This schema captures the key entities and relationships for an ecommerce platfor' at line 3
+2026-04-05 23:36:51.324815 - Starting schema generation
+2026-04-05 23:36:51.327676 - System and user prompts loaded
+2026-04-05 23:36:53.038767 - Schema generated via Groq
+2026-04-05 23:36:53.066051 - Schema saved to file
+2026-04-05 23:36:57.596497 - ERROR: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'The provided MySQL schema includes the following entities:
+
+1.  **users**: Store' at line 3
+2026-04-05 23:43:04.855790 - Starting schema generation
+2026-04-05 23:43:04.859226 - System and user prompts loaded
+2026-04-05 23:43:05.721104 - Schema generated via Groq
+2026-04-05 23:43:05.724196 - Schema saved to file
+2026-04-05 23:43:05.825801 - ERROR: 1050 (42S01): Table 'users' already exists
+2026-04-05 23:44:04.110502 - Starting schema generation
+2026-04-05 23:44:04.113782 - System and user prompts loaded
+2026-04-05 23:44:05.376309 - Schema generated via Groq
+2026-04-05 23:44:05.378696 - Schema saved to file
+2026-04-05 23:44:19.080110 - Schema executed in MySQL

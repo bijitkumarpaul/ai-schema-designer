@@ -1,0 +1,33 @@
+version: "3.9"
+
+services:
+
+  ai_mysql:
+    image: mysql:8
+    container_name: ai_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: ai_schema
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  ai_schema_app:
+    build: .
+    container_name: ai_schema_app
+    depends_on:
+      - ai_mysql
+    environment:
+      MYSQL_HOST: ai_mysql
+      MYSQL_USER: root
+      MYSQL_PASSWORD: root
+      MYSQL_DB: ai_schema
+      GROQ_API_KEY: ${GROQ_API_KEY}
+    volumes:
+      - ./workspace:/app/workspace
+    restart: "no"
+
+volumes:
+  mysql_data:

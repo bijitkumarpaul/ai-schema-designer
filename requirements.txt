@@ -1,0 +1,2 @@
+groq
+mysql-connector-python

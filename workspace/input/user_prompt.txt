@@ -1,0 +1,16 @@
+Design a relational database for an ecommerce platform.
+
+Entities:
+- users
+- products
+- orders
+- payments
+
+Requirements:
+- A user can place multiple orders
+- Each order can contain multiple products
+- Payments are linked to orders
+
+Generate MySQL compatible SQL schema.
+Add drop table command.
+Output only the raw MySQL code. Do not include any explanations, markdown headers, or introductory text. Return only the SQL commands.
